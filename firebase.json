@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "emsi-connect-firebase-b0b82",
+          "appId": "1:464259999084:android:a3c59e4fe8fad47f067f49",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "emsi-connect-firebase-b0b82",
+          "configurations": {
+            "android": "1:464259999084:android:a3c59e4fe8fad47f067f49",
+            "web": "1:464259999084:web:88e2a6854508dba5067f49"
+          }
+        }
+      }
+    }
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
