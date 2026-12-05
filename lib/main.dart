@@ -1,22 +1,25 @@
 import 'package:flutter/material.dart';
 
-import 'screens/home_page.dart';
-import 'screens/profile_page.dart';
-import 'screens/courses_page.dart';
+import 'screens/login_page.dart';
 
-void main() {
-  runApp(const MyApp());
-}
+void main() => runApp(const MyApp());
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       title: 'EMSI Connect',
       debugShowCheckedModeBanner: false,
-      home: CoursesPage(),
+      theme: ThemeData(
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal),
+        inputDecorationTheme: const InputDecorationTheme(
+          border: OutlineInputBorder(),
+        ),
+      ),
+      home: const LoginPage(),
     );
   }
 }

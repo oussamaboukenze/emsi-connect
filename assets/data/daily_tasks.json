@@ -1,0 +1,2502 @@
+[
+  {
+    "id": 1,
+    "title": "Lire 2 pages d’un livre",
+    "category": "Apprendre"
+  },
+  {
+    "id": 2,
+    "title": "Lire 5 pages d’un livre",
+    "category": "Apprendre"
+  },
+  {
+    "id": 3,
+    "title": "Lire un article court",
+    "category": "Apprendre"
+  },
+  {
+    "id": 4,
+    "title": "Lire un chapitre d’un livre",
+    "category": "Apprendre"
+  },
+  {
+    "id": 5,
+    "title": "Apprendre un nouveau mot",
+    "category": "Apprendre"
+  },
+  {
+    "id": 6,
+    "title": "Apprendre 5 nouveaux mots",
+    "category": "Apprendre"
+  },
+  {
+    "id": 7,
+    "title": "Regarder une vidéo éducative de 5 minutes",
+    "category": "Apprendre"
+  },
+  {
+    "id": 8,
+    "title": "Écouter un podcast de 10 minutes",
+    "category": "Apprendre"
+  },
+  {
+    "id": 9,
+    "title": "Lire une citation inspirante",
+    "category": "Apprendre"
+  },
+  {
+    "id": 10,
+    "title": "Écrire une idée apprise aujourd’hui",
+    "category": "Apprendre"
+  },
+  {
+    "id": 11,
+    "title": "Relire ses notes de la veille",
+    "category": "Apprendre"
+  },
+  {
+    "id": 12,
+    "title": "Résumer en 3 phrases ce que tu as lu",
+    "category": "Apprendre"
+  },
+  {
+    "id": 13,
+    "title": "Chercher la définition d’un mot inconnu",
+    "category": "Apprendre"
+  },
+  {
+    "id": 14,
+    "title": "Apprendre un fait intéressant",
+    "category": "Apprendre"
+  },
+  {
+    "id": 15,
+    "title": "Lire un proverbe et son sens",
+    "category": "Apprendre"
+  },
+  {
+    "id": 16,
+    "title": "Regarder un mini-documentaire",
+    "category": "Apprendre"
+  },
+  {
+    "id": 17,
+    "title": "Lire les titres de l’actualité",
+    "category": "Apprendre"
+  },
+  {
+    "id": 18,
+    "title": "Lire 1 page à voix haute",
+    "category": "Apprendre"
+  },
+  {
+    "id": 19,
+    "title": "Faire 5 minutes de révision",
+    "category": "Apprendre"
+  },
+  {
+    "id": 20,
+    "title": "Faire 1 exercice de maths",
+    "category": "Apprendre"
+  },
+  {
+    "id": 21,
+    "title": "Résoudre une énigme",
+    "category": "Apprendre"
+  },
+  {
+    "id": 22,
+    "title": "Faire un mot croisé",
+    "category": "Apprendre"
+  },
+  {
+    "id": 23,
+    "title": "Faire un sudoku",
+    "category": "Apprendre"
+  },
+  {
+    "id": 24,
+    "title": "Apprendre une capitale de pays",
+    "category": "Apprendre"
+  },
+  {
+    "id": 25,
+    "title": "Apprendre un mot d’anglais",
+    "category": "Apprendre"
+  },
+  {
+    "id": 26,
+    "title": "Lire une histoire courte",
+    "category": "Apprendre"
+  },
+  {
+    "id": 27,
+    "title": "Lire un poème",
+    "category": "Apprendre"
+  },
+  {
+    "id": 28,
+    "title": "Noter une question et chercher la réponse",
+    "category": "Apprendre"
+  },
+  {
+    "id": 29,
+    "title": "Apprendre une règle de grammaire",
+    "category": "Apprendre"
+  },
+  {
+    "id": 30,
+    "title": "Revoir 10 flashcards",
+    "category": "Apprendre"
+  },
+  {
+    "id": 31,
+    "title": "Lire la biographie d’une personne célèbre",
+    "category": "Apprendre"
+  },
+  {
+    "id": 32,
+    "title": "Regarder un tutoriel",
+    "category": "Apprendre"
+  },
+  {
+    "id": 33,
+    "title": "Apprendre un raccourci clavier",
+    "category": "Apprendre"
+  },
+  {
+    "id": 34,
+    "title": "Lire la description d’un métier",
+    "category": "Apprendre"
+  },
+  {
+    "id": 35,
+    "title": "Lire 10 minutes avant de dormir",
+    "category": "Apprendre"
+  },
+  {
+    "id": 36,
+    "title": "Écrire 3 choses apprises cette semaine",
+    "category": "Apprendre"
+  },
+  {
+    "id": 37,
+    "title": "Choisir un livre à lire ce mois-ci",
+    "category": "Apprendre"
+  },
+  {
+    "id": 38,
+    "title": "Ajouter un livre à ta liste de lecture",
+    "category": "Apprendre"
+  },
+  {
+    "id": 39,
+    "title": "Faire un quiz en ligne sur un sujet",
+    "category": "Apprendre"
+  },
+  {
+    "id": 40,
+    "title": "Lire un extrait de livre dans une autre langue",
+    "category": "Apprendre"
+  },
+  {
+    "id": 41,
+    "title": "Lire 2 pages du Coran",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 42,
+    "title": "Lire 1 page du Coran",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 43,
+    "title": "Réciter une sourate courte",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 44,
+    "title": "Réviser un verset appris",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 45,
+    "title": "Apprendre un nouveau verset",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 46,
+    "title": "Écouter 10 minutes de Coran",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 47,
+    "title": "Lire la traduction d’un verset",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 48,
+    "title": "Dire 33 fois « Subhanallah »",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 49,
+    "title": "Dire 33 fois « Alhamdulillah »",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 50,
+    "title": "Dire 34 fois « Allahou Akbar »",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 51,
+    "title": "Faire 100 istighfar",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 52,
+    "title": "Faire 10 salawat sur le Prophète ﷺ",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 53,
+    "title": "Lire les invocations du matin",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 54,
+    "title": "Lire les invocations du soir",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 55,
+    "title": "Lire Ayat al-Kursi",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 56,
+    "title": "Faire une dou’a pour un proche",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 57,
+    "title": "Prier à l’heure",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 58,
+    "title": "Faire les ablutions avec attention",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 59,
+    "title": "Faire une prière surérogatoire (sunna)",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 60,
+    "title": "Lire un hadith",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 61,
+    "title": "Apprendre le sens d’un hadith",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 62,
+    "title": "Écouter un petit rappel religieux",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 63,
+    "title": "Faire une aumône (sadaqa), même petite",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 64,
+    "title": "Sourire à quelqu’un",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 65,
+    "title": "Remercier Dieu pour 3 choses",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 66,
+    "title": "Écrire 3 bienfaits dans ta vie",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 67,
+    "title": "Pardonner à quelqu’un dans ton cœur",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 68,
+    "title": "Lire Sourate Al-Ikhlas 3 fois",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 69,
+    "title": "Lire Sourate Al-Mulk",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 70,
+    "title": "Lire Sourate Al-Kahf (le vendredi)",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 71,
+    "title": "Lire l’histoire d’un prophète",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 72,
+    "title": "Lire l’histoire d’un compagnon du Prophète ﷺ",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 73,
+    "title": "Apprendre un des 99 noms d’Allah",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 74,
+    "title": "Rester 5 minutes en silence pour réfléchir",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 75,
+    "title": "Dire « Bismillah » avant de manger",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 76,
+    "title": "Appeler un proche pour garder le lien familial",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 77,
+    "title": "Faire une bonne action en secret",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 78,
+    "title": "Écouter un autre récitant",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 79,
+    "title": "Réviser les horaires de prière",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 80,
+    "title": "Préparer ton tapis de prière pour demain",
+    "category": "Spiritualité"
+  },
+  {
+    "id": 81,
+    "title": "10 pompes",
+    "category": "Bouger"
+  },
+  {
+    "id": 82,
+    "title": "10 abdos",
+    "category": "Bouger"
+  },
+  {
+    "id": 83,
+    "title": "10 squats",
+    "category": "Bouger"
+  },
+  {
+    "id": 84,
+    "title": "20 squats",
+    "category": "Bouger"
+  },
+  {
+    "id": 85,
+    "title": "10 fentes",
+    "category": "Bouger"
+  },
+  {
+    "id": 86,
+    "title": "Planche 30 secondes",
+    "category": "Bouger"
+  },
+  {
+    "id": 87,
+    "title": "Planche 1 minute",
+    "category": "Bouger"
+  },
+  {
+    "id": 88,
+    "title": "20 jumping jacks",
+    "category": "Bouger"
+  },
+  {
+    "id": 89,
+    "title": "Marcher 10 minutes",
+    "category": "Bouger"
+  },
+  {
+    "id": 90,
+    "title": "Marcher 5 000 pas",
+    "category": "Bouger"
+  },
+  {
+    "id": 91,
+    "title": "Prendre les escaliers",
+    "category": "Bouger"
+  },
+  {
+    "id": 92,
+    "title": "Étirer le dos 2 minutes",
+    "category": "Bouger"
+  },
+  {
+    "id": 93,
+    "title": "Étirer les jambes 2 minutes",
+    "category": "Bouger"
+  },
+  {
+    "id": 94,
+    "title": "Étirer le cou doucement",
+    "category": "Bouger"
+  },
+  {
+    "id": 95,
+    "title": "10 rotations des épaules",
+    "category": "Bouger"
+  },
+  {
+    "id": 96,
+    "title": "10 rotations des poignets",
+    "category": "Bouger"
+  },
+  {
+    "id": 97,
+    "title": "10 rotations des chevilles",
+    "category": "Bouger"
+  },
+  {
+    "id": 98,
+    "title": "Sauter à la corde 1 minute",
+    "category": "Bouger"
+  },
+  {
+    "id": 99,
+    "title": "Gainage latéral 15 secondes de chaque côté",
+    "category": "Bouger"
+  },
+  {
+    "id": 100,
+    "title": "10 relevés de jambes",
+    "category": "Bouger"
+  },
+  {
+    "id": 101,
+    "title": "15 montées sur la pointe des pieds",
+    "category": "Bouger"
+  },
+  {
+    "id": 102,
+    "title": "10 dips sur une chaise",
+    "category": "Bouger"
+  },
+  {
+    "id": 103,
+    "title": "Danser 5 minutes",
+    "category": "Bouger"
+  },
+  {
+    "id": 104,
+    "title": "Courir sur place 1 minute",
+    "category": "Bouger"
+  },
+  {
+    "id": 105,
+    "title": "10 montées de genoux",
+    "category": "Bouger"
+  },
+  {
+    "id": 106,
+    "title": "10 burpees",
+    "category": "Bouger"
+  },
+  {
+    "id": 107,
+    "title": "Chaise murale 20 secondes",
+    "category": "Bouger"
+  },
+  {
+    "id": 108,
+    "title": "Toucher tes pieds 10 fois",
+    "category": "Bouger"
+  },
+  {
+    "id": 109,
+    "title": "10 pompes sur les genoux",
+    "category": "Bouger"
+  },
+  {
+    "id": 110,
+    "title": "10 ponts fessiers",
+    "category": "Bouger"
+  },
+  {
+    "id": 111,
+    "title": "Faire 3 minutes d’échauffement",
+    "category": "Bouger"
+  },
+  {
+    "id": 112,
+    "title": "Marcher 5 minutes après le repas",
+    "category": "Bouger"
+  },
+  {
+    "id": 113,
+    "title": "Descendre un arrêt plus tôt et marcher",
+    "category": "Bouger"
+  },
+  {
+    "id": 114,
+    "title": "Faire 5 minutes de yoga",
+    "category": "Bouger"
+  },
+  {
+    "id": 115,
+    "title": "Faire 10 grandes respirations",
+    "category": "Bouger"
+  },
+  {
+    "id": 116,
+    "title": "Tenir en équilibre sur un pied 30 secondes",
+    "category": "Bouger"
+  },
+  {
+    "id": 117,
+    "title": "10 mountain climbers",
+    "category": "Bouger"
+  },
+  {
+    "id": 118,
+    "title": "10 « superman » au sol",
+    "category": "Bouger"
+  },
+  {
+    "id": 119,
+    "title": "Faire du vélo 10 minutes",
+    "category": "Bouger"
+  },
+  {
+    "id": 120,
+    "title": "Jouer au foot 10 minutes",
+    "category": "Bouger"
+  },
+  {
+    "id": 121,
+    "title": "10 pompes diamant",
+    "category": "Bouger"
+  },
+  {
+    "id": 122,
+    "title": "15 abdos « bicyclette »",
+    "category": "Bouger"
+  },
+  {
+    "id": 123,
+    "title": "20 grands cercles avec les bras",
+    "category": "Bouger"
+  },
+  {
+    "id": 124,
+    "title": "Prendre l’air dehors 5 minutes",
+    "category": "Bouger"
+  },
+  {
+    "id": 125,
+    "title": "Gainage 1 minute",
+    "category": "Bouger"
+  },
+  {
+    "id": 126,
+    "title": "Se lever et bouger chaque heure",
+    "category": "Bouger"
+  },
+  {
+    "id": 127,
+    "title": "10 squats sautés",
+    "category": "Bouger"
+  },
+  {
+    "id": 128,
+    "title": "Étirements avant de dormir",
+    "category": "Bouger"
+  },
+  {
+    "id": 129,
+    "title": "2 minutes de shadow boxing",
+    "category": "Bouger"
+  },
+  {
+    "id": 130,
+    "title": "3 tractions (ou ton maximum)",
+    "category": "Bouger"
+  },
+  {
+    "id": 131,
+    "title": "Demander à quelqu’un comment il va",
+    "category": "Relations"
+  },
+  {
+    "id": 132,
+    "title": "Demander un conseil à un ami",
+    "category": "Relations"
+  },
+  {
+    "id": 133,
+    "title": "Demander une idée de livre à un ami",
+    "category": "Relations"
+  },
+  {
+    "id": 134,
+    "title": "Demander une recette à un proche",
+    "category": "Relations"
+  },
+  {
+    "id": 135,
+    "title": "Demander à un parent une histoire de sa jeunesse",
+    "category": "Relations"
+  },
+  {
+    "id": 136,
+    "title": "Demander de l’aide pour une tâche",
+    "category": "Relations"
+  },
+  {
+    "id": 137,
+    "title": "Demander à un collègue ce qu’il aime dans son travail",
+    "category": "Relations"
+  },
+  {
+    "id": 138,
+    "title": "Demander à un ami son objectif du moment",
+    "category": "Relations"
+  },
+  {
+    "id": 139,
+    "title": "Demander un souvenir à un grand-parent",
+    "category": "Relations"
+  },
+  {
+    "id": 140,
+    "title": "Demander à quelqu’un de t’apprendre une compétence",
+    "category": "Relations"
+  },
+  {
+    "id": 141,
+    "title": "Demander un avis honnête sur ton travail",
+    "category": "Relations"
+  },
+  {
+    "id": 142,
+    "title": "Demander une idée de film",
+    "category": "Relations"
+  },
+  {
+    "id": 143,
+    "title": "Demander la chanson préférée de quelqu’un",
+    "category": "Relations"
+  },
+  {
+    "id": 144,
+    "title": "Demander à un voisin s’il a besoin de quelque chose",
+    "category": "Relations"
+  },
+  {
+    "id": 145,
+    "title": "Demander à ton frère/ta sœur comment s’est passée sa journée",
+    "category": "Relations"
+  },
+  {
+    "id": 146,
+    "title": "Prendre des nouvelles d’un ancien ami",
+    "category": "Relations"
+  },
+  {
+    "id": 147,
+    "title": "Demander une explication à un professeur",
+    "category": "Relations"
+  },
+  {
+    "id": 148,
+    "title": "Demander un feedback à ton chef",
+    "category": "Relations"
+  },
+  {
+    "id": 149,
+    "title": "Demander une application utile",
+    "category": "Relations"
+  },
+  {
+    "id": 150,
+    "title": "Demander à quelqu’un son meilleur conseil de vie",
+    "category": "Relations"
+  },
+  {
+    "id": 151,
+    "title": "Envoyer un message à un ami",
+    "category": "Relations"
+  },
+  {
+    "id": 152,
+    "title": "Appeler un membre de la famille",
+    "category": "Relations"
+  },
+  {
+    "id": 153,
+    "title": "Envoyer un compliment sincère",
+    "category": "Relations"
+  },
+  {
+    "id": 154,
+    "title": "Dire merci à quelqu’un",
+    "category": "Relations"
+  },
+  {
+    "id": 155,
+    "title": "Écrire un petit mot de remerciement",
+    "category": "Relations"
+  },
+  {
+    "id": 156,
+    "title": "Souhaiter un joyeux anniversaire",
+    "category": "Relations"
+  },
+  {
+    "id": 157,
+    "title": "Envoyer une photo souvenir à un ami",
+    "category": "Relations"
+  },
+  {
+    "id": 158,
+    "title": "Répondre à un message en retard",
+    "category": "Relations"
+  },
+  {
+    "id": 159,
+    "title": "Te présenter à quelqu’un de nouveau",
+    "category": "Relations"
+  },
+  {
+    "id": 160,
+    "title": "Inviter un ami à prendre un thé",
+    "category": "Relations"
+  },
+  {
+    "id": 161,
+    "title": "Dire bonjour à un voisin",
+    "category": "Relations"
+  },
+  {
+    "id": 162,
+    "title": "Écouter quelqu’un 5 minutes sans l’interrompre",
+    "category": "Relations"
+  },
+  {
+    "id": 163,
+    "title": "Féliciter quelqu’un pour un succès",
+    "category": "Relations"
+  },
+  {
+    "id": 164,
+    "title": "Envoyer un message vocal à un proche",
+    "category": "Relations"
+  },
+  {
+    "id": 165,
+    "title": "Prendre des nouvelles d’un malade",
+    "category": "Relations"
+  },
+  {
+    "id": 166,
+    "title": "Proposer ton aide à quelqu’un",
+    "category": "Relations"
+  },
+  {
+    "id": 167,
+    "title": "Partager un article utile avec un ami",
+    "category": "Relations"
+  },
+  {
+    "id": 168,
+    "title": "Remercier un professeur ou un chef",
+    "category": "Relations"
+  },
+  {
+    "id": 169,
+    "title": "Offrir un petit cadeau simple",
+    "category": "Relations"
+  },
+  {
+    "id": 170,
+    "title": "Reprendre contact avec quelqu’un perdu de vue",
+    "category": "Relations"
+  },
+  {
+    "id": 171,
+    "title": "Faire ton lit",
+    "category": "Maison"
+  },
+  {
+    "id": 172,
+    "title": "Ranger ton bureau",
+    "category": "Maison"
+  },
+  {
+    "id": 173,
+    "title": "Ranger un tiroir",
+    "category": "Maison"
+  },
+  {
+    "id": 174,
+    "title": "Laver la vaisselle",
+    "category": "Maison"
+  },
+  {
+    "id": 175,
+    "title": "Vider le lave-vaisselle",
+    "category": "Maison"
+  },
+  {
+    "id": 176,
+    "title": "Sortir les poubelles",
+    "category": "Maison"
+  },
+  {
+    "id": 177,
+    "title": "Balayer une pièce",
+    "category": "Maison"
+  },
+  {
+    "id": 178,
+    "title": "Passer l’aspirateur dans une pièce",
+    "category": "Maison"
+  },
+  {
+    "id": 179,
+    "title": "Passer la serpillière",
+    "category": "Maison"
+  },
+  {
+    "id": 180,
+    "title": "Essuyer la table",
+    "category": "Maison"
+  },
+  {
+    "id": 181,
+    "title": "Nettoyer le miroir",
+    "category": "Maison"
+  },
+  {
+    "id": 182,
+    "title": "Nettoyer l’évier",
+    "category": "Maison"
+  },
+  {
+    "id": 183,
+    "title": "Nettoyer la salle de bain 5 minutes",
+    "category": "Maison"
+  },
+  {
+    "id": 184,
+    "title": "Lancer une machine à laver",
+    "category": "Maison"
+  },
+  {
+    "id": 185,
+    "title": "Étendre le linge",
+    "category": "Maison"
+  },
+  {
+    "id": 186,
+    "title": "Plier le linge",
+    "category": "Maison"
+  },
+  {
+    "id": 187,
+    "title": "Ranger les vêtements dans l’armoire",
+    "category": "Maison"
+  },
+  {
+    "id": 188,
+    "title": "Trier les vêtements à donner",
+    "category": "Maison"
+  },
+  {
+    "id": 189,
+    "title": "Changer les draps",
+    "category": "Maison"
+  },
+  {
+    "id": 190,
+    "title": "Arroser les plantes",
+    "category": "Maison"
+  },
+  {
+    "id": 191,
+    "title": "Aérer la maison 5 minutes",
+    "category": "Maison"
+  },
+  {
+    "id": 192,
+    "title": "Ranger les chaussures",
+    "category": "Maison"
+  },
+  {
+    "id": 193,
+    "title": "Ranger l’entrée",
+    "category": "Maison"
+  },
+  {
+    "id": 194,
+    "title": "Nettoyer l’écran de ton téléphone",
+    "category": "Maison"
+  },
+  {
+    "id": 195,
+    "title": "Nettoyer le clavier de l’ordinateur",
+    "category": "Maison"
+  },
+  {
+    "id": 196,
+    "title": "Jeter 5 choses inutiles",
+    "category": "Maison"
+  },
+  {
+    "id": 197,
+    "title": "Ranger une étagère",
+    "category": "Maison"
+  },
+  {
+    "id": 198,
+    "title": "Dépoussiérer une étagère",
+    "category": "Maison"
+  },
+  {
+    "id": 199,
+    "title": "Nettoyer une étagère du frigo",
+    "category": "Maison"
+  },
+  {
+    "id": 200,
+    "title": "Jeter les aliments périmés",
+    "category": "Maison"
+  },
+  {
+    "id": 201,
+    "title": "Nettoyer le micro-ondes",
+    "category": "Maison"
+  },
+  {
+    "id": 202,
+    "title": "Nettoyer les vitres d’une fenêtre",
+    "category": "Maison"
+  },
+  {
+    "id": 203,
+    "title": "Ranger la table de nuit",
+    "category": "Maison"
+  },
+  {
+    "id": 204,
+    "title": "Préparer tes vêtements pour demain",
+    "category": "Maison"
+  },
+  {
+    "id": 205,
+    "title": "Préparer ton sac pour demain",
+    "category": "Maison"
+  },
+  {
+    "id": 206,
+    "title": "Remettre chaque objet à sa place",
+    "category": "Maison"
+  },
+  {
+    "id": 207,
+    "title": "Ranger les câbles",
+    "category": "Maison"
+  },
+  {
+    "id": 208,
+    "title": "Dépoussiérer une lampe",
+    "category": "Maison"
+  },
+  {
+    "id": 209,
+    "title": "Changer une ampoule grillée",
+    "category": "Maison"
+  },
+  {
+    "id": 210,
+    "title": "Réparer une petite chose cassée",
+    "category": "Maison"
+  },
+  {
+    "id": 211,
+    "title": "Ranger la cuisine avant de dormir",
+    "category": "Maison"
+  },
+  {
+    "id": 212,
+    "title": "Nettoyer la table de la cuisine",
+    "category": "Maison"
+  },
+  {
+    "id": 213,
+    "title": "Nettoyer la plaque de cuisson",
+    "category": "Maison"
+  },
+  {
+    "id": 214,
+    "title": "Ranger les épices",
+    "category": "Maison"
+  },
+  {
+    "id": 215,
+    "title": "Ranger les produits de nettoyage",
+    "category": "Maison"
+  },
+  {
+    "id": 216,
+    "title": "Laver un vêtement à la main",
+    "category": "Maison"
+  },
+  {
+    "id": 217,
+    "title": "Repasser une chemise",
+    "category": "Maison"
+  },
+  {
+    "id": 218,
+    "title": "Nettoyer tes chaussures",
+    "category": "Maison"
+  },
+  {
+    "id": 219,
+    "title": "Ranger les papiers sur ton bureau",
+    "category": "Maison"
+  },
+  {
+    "id": 220,
+    "title": "Jeter les vieux papiers",
+    "category": "Maison"
+  },
+  {
+    "id": 221,
+    "title": "Mettre des étiquettes sur des boîtes",
+    "category": "Maison"
+  },
+  {
+    "id": 222,
+    "title": "Ranger les objets qui traînent",
+    "category": "Maison"
+  },
+  {
+    "id": 223,
+    "title": "Vider ton sac à dos",
+    "category": "Maison"
+  },
+  {
+    "id": 224,
+    "title": "Nettoyer ton sac",
+    "category": "Maison"
+  },
+  {
+    "id": 225,
+    "title": "Nettoyer les poignées de porte",
+    "category": "Maison"
+  },
+  {
+    "id": 226,
+    "title": "Secouer un tapis",
+    "category": "Maison"
+  },
+  {
+    "id": 227,
+    "title": "Ranger tes livres",
+    "category": "Maison"
+  },
+  {
+    "id": 228,
+    "title": "Faire une liste de courses",
+    "category": "Maison"
+  },
+  {
+    "id": 229,
+    "title": "Ranger les médicaments",
+    "category": "Maison"
+  },
+  {
+    "id": 230,
+    "title": "Mettre de la musique et ranger 10 minutes",
+    "category": "Maison"
+  },
+  {
+    "id": 231,
+    "title": "Boire un verre d’eau",
+    "category": "Bien-être"
+  },
+  {
+    "id": 232,
+    "title": "Boire 2 litres d’eau dans la journée",
+    "category": "Bien-être"
+  },
+  {
+    "id": 233,
+    "title": "Dormir avant minuit",
+    "category": "Bien-être"
+  },
+  {
+    "id": 234,
+    "title": "Manger un fruit",
+    "category": "Bien-être"
+  },
+  {
+    "id": 235,
+    "title": "Manger un légume",
+    "category": "Bien-être"
+  },
+  {
+    "id": 236,
+    "title": "Prendre 5 minutes de soleil",
+    "category": "Bien-être"
+  },
+  {
+    "id": 237,
+    "title": "Respirer profondément 1 minute",
+    "category": "Bien-être"
+  },
+  {
+    "id": 238,
+    "title": "Méditer 5 minutes",
+    "category": "Bien-être"
+  },
+  {
+    "id": 239,
+    "title": "Te coucher à heure fixe",
+    "category": "Bien-être"
+  },
+  {
+    "id": 240,
+    "title": "Te lever à heure fixe",
+    "category": "Bien-être"
+  },
+  {
+    "id": 241,
+    "title": "Éteindre les écrans 30 minutes avant de dormir",
+    "category": "Bien-être"
+  },
+  {
+    "id": 242,
+    "title": "Faire une pause de 5 minutes loin de l’écran",
+    "category": "Bien-être"
+  },
+  {
+    "id": 243,
+    "title": "Regarder au loin pour reposer les yeux",
+    "category": "Bien-être"
+  },
+  {
+    "id": 244,
+    "title": "Te brosser les dents 2 minutes",
+    "category": "Bien-être"
+  },
+  {
+    "id": 245,
+    "title": "Passer le fil dentaire",
+    "category": "Bien-être"
+  },
+  {
+    "id": 246,
+    "title": "Prendre une douche fraîche",
+    "category": "Bien-être"
+  },
+  {
+    "id": 247,
+    "title": "Masser tes épaules",
+    "category": "Bien-être"
+  },
+  {
+    "id": 248,
+    "title": "Te tenir droit 10 minutes",
+    "category": "Bien-être"
+  },
+  {
+    "id": 249,
+    "title": "Éviter les sodas aujourd’hui",
+    "category": "Bien-être"
+  },
+  {
+    "id": 250,
+    "title": "Remplacer un snack sucré par un fruit",
+    "category": "Bien-être"
+  },
+  {
+    "id": 251,
+    "title": "Noter ton humeur du jour",
+    "category": "Bien-être"
+  },
+  {
+    "id": 252,
+    "title": "Écrire 3 choses qui te rendent heureux",
+    "category": "Bien-être"
+  },
+  {
+    "id": 253,
+    "title": "Prendre tes vitamines (si prescrites)",
+    "category": "Bien-être"
+  },
+  {
+    "id": 254,
+    "title": "Manger lentement",
+    "category": "Bien-être"
+  },
+  {
+    "id": 255,
+    "title": "Bien mâcher chaque bouchée",
+    "category": "Bien-être"
+  },
+  {
+    "id": 256,
+    "title": "Ne pas grignoter après le dîner",
+    "category": "Bien-être"
+  },
+  {
+    "id": 257,
+    "title": "Prendre le petit-déjeuner",
+    "category": "Bien-être"
+  },
+  {
+    "id": 258,
+    "title": "Faire une sieste de 15 minutes",
+    "category": "Bien-être"
+  },
+  {
+    "id": 259,
+    "title": "Prendre un moment pour rire",
+    "category": "Bien-être"
+  },
+  {
+    "id": 260,
+    "title": "Écouter une musique calme",
+    "category": "Bien-être"
+  },
+  {
+    "id": 261,
+    "title": "Prendre rendez-vous chez le médecin ou le dentiste si besoin",
+    "category": "Bien-être"
+  },
+  {
+    "id": 262,
+    "title": "Noter combien d’heures tu as dormi",
+    "category": "Bien-être"
+  },
+  {
+    "id": 263,
+    "title": "Faire une promenade dans la nature",
+    "category": "Bien-être"
+  },
+  {
+    "id": 264,
+    "title": "Mettre de la crème solaire",
+    "category": "Bien-être"
+  },
+  {
+    "id": 265,
+    "title": "Boire une tisane ou un thé à la menthe sans sucre",
+    "category": "Bien-être"
+  },
+  {
+    "id": 266,
+    "title": "Écrire ce qui te stresse",
+    "category": "Bien-être"
+  },
+  {
+    "id": 267,
+    "title": "Dire non à une chose qui te fatigue",
+    "category": "Bien-être"
+  },
+  {
+    "id": 268,
+    "title": "Faire 4 respirations carrées (4-4-4-4)",
+    "category": "Bien-être"
+  },
+  {
+    "id": 269,
+    "title": "Te masser les mains",
+    "category": "Bien-être"
+  },
+  {
+    "id": 270,
+    "title": "Ne rien faire pendant 10 minutes",
+    "category": "Bien-être"
+  },
+  {
+    "id": 271,
+    "title": "Préparer un thé",
+    "category": "Cuisine"
+  },
+  {
+    "id": 272,
+    "title": "Préparer une salade simple",
+    "category": "Cuisine"
+  },
+  {
+    "id": 273,
+    "title": "Préparer des œufs",
+    "category": "Cuisine"
+  },
+  {
+    "id": 274,
+    "title": "Préparer un sandwich sain",
+    "category": "Cuisine"
+  },
+  {
+    "id": 275,
+    "title": "Préparer un jus de fruits frais",
+    "category": "Cuisine"
+  },
+  {
+    "id": 276,
+    "title": "Cuire du riz",
+    "category": "Cuisine"
+  },
+  {
+    "id": 277,
+    "title": "Cuire des pâtes",
+    "category": "Cuisine"
+  },
+  {
+    "id": 278,
+    "title": "Préparer une soupe",
+    "category": "Cuisine"
+  },
+  {
+    "id": 279,
+    "title": "Apprendre une nouvelle recette",
+    "category": "Cuisine"
+  },
+  {
+    "id": 280,
+    "title": "Cuisiner un plat pour ta famille",
+    "category": "Cuisine"
+  },
+  {
+    "id": 281,
+    "title": "Préparer ton repas pour demain",
+    "category": "Cuisine"
+  },
+  {
+    "id": 282,
+    "title": "Préparer ton petit-déjeuner la veille",
+    "category": "Cuisine"
+  },
+  {
+    "id": 283,
+    "title": "Préparer un smoothie",
+    "category": "Cuisine"
+  },
+  {
+    "id": 284,
+    "title": "Couper des légumes pour la semaine",
+    "category": "Cuisine"
+  },
+  {
+    "id": 285,
+    "title": "Faire du pain ou des msemen",
+    "category": "Cuisine"
+  },
+  {
+    "id": 286,
+    "title": "Goûter un nouveau fruit",
+    "category": "Cuisine"
+  },
+  {
+    "id": 287,
+    "title": "Goûter une nouvelle épice",
+    "category": "Cuisine"
+  },
+  {
+    "id": 288,
+    "title": "Préparer une collation saine (amandes, dattes)",
+    "category": "Cuisine"
+  },
+  {
+    "id": 289,
+    "title": "Faire la liste des repas de la semaine",
+    "category": "Cuisine"
+  },
+  {
+    "id": 290,
+    "title": "Nettoyer le plan de travail après avoir cuisiné",
+    "category": "Cuisine"
+  },
+  {
+    "id": 291,
+    "title": "Laver les fruits et légumes",
+    "category": "Cuisine"
+  },
+  {
+    "id": 292,
+    "title": "Cuire des légumes à la vapeur",
+    "category": "Cuisine"
+  },
+  {
+    "id": 293,
+    "title": "Préparer un yaourt avec des fruits",
+    "category": "Cuisine"
+  },
+  {
+    "id": 294,
+    "title": "Faire des dattes farcies",
+    "category": "Cuisine"
+  },
+  {
+    "id": 295,
+    "title": "Faire une omelette",
+    "category": "Cuisine"
+  },
+  {
+    "id": 296,
+    "title": "Préparer une limonade maison",
+    "category": "Cuisine"
+  },
+  {
+    "id": 297,
+    "title": "Congeler des restes",
+    "category": "Cuisine"
+  },
+  {
+    "id": 298,
+    "title": "Vérifier les dates de péremption",
+    "category": "Cuisine"
+  },
+  {
+    "id": 299,
+    "title": "Remplir une bouteille d’eau pour demain",
+    "category": "Cuisine"
+  },
+  {
+    "id": 300,
+    "title": "Cuisiner avec quelqu’un",
+    "category": "Cuisine"
+  },
+  {
+    "id": 301,
+    "title": "Écrire les 3 choses importantes du jour",
+    "category": "Organisation"
+  },
+  {
+    "id": 302,
+    "title": "Répondre à un email",
+    "category": "Organisation"
+  },
+  {
+    "id": 303,
+    "title": "Supprimer 10 emails inutiles",
+    "category": "Organisation"
+  },
+  {
+    "id": 304,
+    "title": "Te désabonner d’une newsletter",
+    "category": "Organisation"
+  },
+  {
+    "id": 305,
+    "title": "Supprimer 10 photos inutiles",
+    "category": "Organisation"
+  },
+  {
+    "id": 306,
+    "title": "Ranger le bureau de ton ordinateur",
+    "category": "Organisation"
+  },
+  {
+    "id": 307,
+    "title": "Vider la corbeille de l’ordinateur",
+    "category": "Organisation"
+  },
+  {
+    "id": 308,
+    "title": "Sauvegarder un document important",
+    "category": "Organisation"
+  },
+  {
+    "id": 309,
+    "title": "Mettre à jour ton téléphone",
+    "category": "Organisation"
+  },
+  {
+    "id": 310,
+    "title": "Changer un mot de passe faible",
+    "category": "Organisation"
+  },
+  {
+    "id": 311,
+    "title": "Fermer les onglets inutiles",
+    "category": "Organisation"
+  },
+  {
+    "id": 312,
+    "title": "Désinstaller une application inutile",
+    "category": "Organisation"
+  },
+  {
+    "id": 313,
+    "title": "Travailler 25 minutes sans distraction",
+    "category": "Organisation"
+  },
+  {
+    "id": 314,
+    "title": "Terminer une petite tâche en attente",
+    "category": "Organisation"
+  },
+  {
+    "id": 315,
+    "title": "Écrire ton planning de demain",
+    "category": "Organisation"
+  },
+  {
+    "id": 316,
+    "title": "Faire le point sur ta semaine",
+    "category": "Organisation"
+  },
+  {
+    "id": 317,
+    "title": "Mettre ton téléphone en silencieux 1 heure",
+    "category": "Organisation"
+  },
+  {
+    "id": 318,
+    "title": "Travailler 10 minutes sur un projet repoussé",
+    "category": "Organisation"
+  },
+  {
+    "id": 319,
+    "title": "Mettre à jour ton CV",
+    "category": "Organisation"
+  },
+  {
+    "id": 320,
+    "title": "Mettre à jour ton profil LinkedIn",
+    "category": "Organisation"
+  },
+  {
+    "id": 321,
+    "title": "Apprendre un petit truc sur Excel",
+    "category": "Organisation"
+  },
+  {
+    "id": 322,
+    "title": "T’entraîner à taper vite 5 minutes",
+    "category": "Organisation"
+  },
+  {
+    "id": 323,
+    "title": "Renommer des fichiers pour les ranger",
+    "category": "Organisation"
+  },
+  {
+    "id": 324,
+    "title": "Créer un dossier pour un projet",
+    "category": "Organisation"
+  },
+  {
+    "id": 325,
+    "title": "Écrire un objectif pour la semaine",
+    "category": "Organisation"
+  },
+  {
+    "id": 326,
+    "title": "Cocher une tâche de ta liste",
+    "category": "Organisation"
+  },
+  {
+    "id": 327,
+    "title": "Prendre une pause de 5 minutes",
+    "category": "Organisation"
+  },
+  {
+    "id": 328,
+    "title": "Faire d’abord la tâche la plus difficile",
+    "category": "Organisation"
+  },
+  {
+    "id": 329,
+    "title": "Noter une idée de projet",
+    "category": "Organisation"
+  },
+  {
+    "id": 330,
+    "title": "Répondre à un message en attente",
+    "category": "Organisation"
+  },
+  {
+    "id": 331,
+    "title": "Désactiver les notifications inutiles",
+    "category": "Organisation"
+  },
+  {
+    "id": 332,
+    "title": "Vérifier ton agenda de demain",
+    "category": "Organisation"
+  },
+  {
+    "id": 333,
+    "title": "Préparer les documents pour une réunion",
+    "category": "Organisation"
+  },
+  {
+    "id": 334,
+    "title": "Faire une liste de choses à arrêter de faire",
+    "category": "Organisation"
+  },
+  {
+    "id": 335,
+    "title": "Écrire une idée d’amélioration au travail",
+    "category": "Organisation"
+  },
+  {
+    "id": 336,
+    "title": "Archiver de vieux fichiers",
+    "category": "Organisation"
+  },
+  {
+    "id": 337,
+    "title": "Charger ton téléphone avant de dormir",
+    "category": "Organisation"
+  },
+  {
+    "id": 338,
+    "title": "Nettoyer ta boîte de réception",
+    "category": "Organisation"
+  },
+  {
+    "id": 339,
+    "title": "Noter ce que tu as accompli aujourd’hui",
+    "category": "Organisation"
+  },
+  {
+    "id": 340,
+    "title": "Apprendre une nouvelle fonction d’une application",
+    "category": "Organisation"
+  },
+  {
+    "id": 341,
+    "title": "Reprogrammer une tâche en retard",
+    "category": "Organisation"
+  },
+  {
+    "id": 342,
+    "title": "Supprimer des contacts inutiles",
+    "category": "Organisation"
+  },
+  {
+    "id": 343,
+    "title": "Faire une to-do list pour la semaine",
+    "category": "Organisation"
+  },
+  {
+    "id": 344,
+    "title": "Photographier tes notes importantes",
+    "category": "Organisation"
+  },
+  {
+    "id": 345,
+    "title": "Ranger tes notes de cours ou de travail",
+    "category": "Organisation"
+  },
+  {
+    "id": 346,
+    "title": "Écrire un email pour demander quelque chose",
+    "category": "Organisation"
+  },
+  {
+    "id": 347,
+    "title": "Regarder une offre d’emploi ou de formation",
+    "category": "Organisation"
+  },
+  {
+    "id": 348,
+    "title": "T’inscrire à une formation gratuite",
+    "category": "Organisation"
+  },
+  {
+    "id": 349,
+    "title": "Écrire ce que tu feras demain matin",
+    "category": "Organisation"
+  },
+  {
+    "id": 350,
+    "title": "Faire le bilan de ta journée en 3 minutes",
+    "category": "Organisation"
+  },
+  {
+    "id": 351,
+    "title": "Dessiner 5 minutes",
+    "category": "Créativité"
+  },
+  {
+    "id": 352,
+    "title": "Écrire dans un journal",
+    "category": "Créativité"
+  },
+  {
+    "id": 353,
+    "title": "Écrire un paragraphe sur ta journée",
+    "category": "Créativité"
+  },
+  {
+    "id": 354,
+    "title": "Prendre une belle photo",
+    "category": "Créativité"
+  },
+  {
+    "id": 355,
+    "title": "Écrire un poème de 4 lignes",
+    "category": "Créativité"
+  },
+  {
+    "id": 356,
+    "title": "Écrire une histoire en 5 phrases",
+    "category": "Créativité"
+  },
+  {
+    "id": 357,
+    "title": "Colorier 10 minutes",
+    "category": "Créativité"
+  },
+  {
+    "id": 358,
+    "title": "Écouter un nouvel album",
+    "category": "Créativité"
+  },
+  {
+    "id": 359,
+    "title": "Jouer d’un instrument 10 minutes",
+    "category": "Créativité"
+  },
+  {
+    "id": 360,
+    "title": "Chanter ta chanson préférée",
+    "category": "Créativité"
+  },
+  {
+    "id": 361,
+    "title": "Faire un petit objet en papier",
+    "category": "Créativité"
+  },
+  {
+    "id": 362,
+    "title": "Inventer une idée de business",
+    "category": "Créativité"
+  },
+  {
+    "id": 363,
+    "title": "Écrire 10 idées en 5 minutes",
+    "category": "Créativité"
+  },
+  {
+    "id": 364,
+    "title": "Faire un collage",
+    "category": "Créativité"
+  },
+  {
+    "id": 365,
+    "title": "Écrire une lettre à toi-même dans le futur",
+    "category": "Créativité"
+  },
+  {
+    "id": 366,
+    "title": "Apprendre une courte chanson",
+    "category": "Créativité"
+  },
+  {
+    "id": 367,
+    "title": "Photographier 3 choses jolies",
+    "category": "Créativité"
+  },
+  {
+    "id": 368,
+    "title": "Écrire 5 buts pour l’année",
+    "category": "Créativité"
+  },
+  {
+    "id": 369,
+    "title": "Imaginer ta journée idéale",
+    "category": "Créativité"
+  },
+  {
+    "id": 370,
+    "title": "Dessiner ton animal préféré",
+    "category": "Créativité"
+  },
+  {
+    "id": 371,
+    "title": "Faire un petit montage vidéo",
+    "category": "Créativité"
+  },
+  {
+    "id": 372,
+    "title": "Créer une playlist",
+    "category": "Créativité"
+  },
+  {
+    "id": 373,
+    "title": "Écrire un rap de 4 lignes",
+    "category": "Créativité"
+  },
+  {
+    "id": 374,
+    "title": "Décorer un coin de ta chambre",
+    "category": "Créativité"
+  },
+  {
+    "id": 375,
+    "title": "Planter une petite plante",
+    "category": "Créativité"
+  },
+  {
+    "id": 376,
+    "title": "Apprendre à faire un nœud",
+    "category": "Créativité"
+  },
+  {
+    "id": 377,
+    "title": "Faire un origami",
+    "category": "Créativité"
+  },
+  {
+    "id": 378,
+    "title": "Écrire ton rêve de la nuit",
+    "category": "Créativité"
+  },
+  {
+    "id": 379,
+    "title": "Écrire 10 choses que tu aimes",
+    "category": "Créativité"
+  },
+  {
+    "id": 380,
+    "title": "Faire un petit jeu de logique",
+    "category": "Créativité"
+  },
+  {
+    "id": 381,
+    "title": "Noter tes dépenses du jour",
+    "category": "Budget"
+  },
+  {
+    "id": 382,
+    "title": "Mettre 10 dirhams de côté",
+    "category": "Budget"
+  },
+  {
+    "id": 383,
+    "title": "Vérifier ton solde bancaire",
+    "category": "Budget"
+  },
+  {
+    "id": 384,
+    "title": "Faire un petit budget du mois",
+    "category": "Budget"
+  },
+  {
+    "id": 385,
+    "title": "Annuler un abonnement inutile",
+    "category": "Budget"
+  },
+  {
+    "id": 386,
+    "title": "Comparer deux prix avant d’acheter",
+    "category": "Budget"
+  },
+  {
+    "id": 387,
+    "title": "Attendre 24 h avant un achat impulsif",
+    "category": "Budget"
+  },
+  {
+    "id": 388,
+    "title": "Faire une liste « besoins » et « envies »",
+    "category": "Budget"
+  },
+  {
+    "id": 389,
+    "title": "Lire un article sur l’épargne",
+    "category": "Budget"
+  },
+  {
+    "id": 390,
+    "title": "Payer une facture en attente",
+    "category": "Budget"
+  },
+  {
+    "id": 391,
+    "title": "Vérifier les factures du mois",
+    "category": "Budget"
+  },
+  {
+    "id": 392,
+    "title": "Fixer un objectif d’épargne",
+    "category": "Budget"
+  },
+  {
+    "id": 393,
+    "title": "Vendre un objet que tu n’utilises plus",
+    "category": "Budget"
+  },
+  {
+    "id": 394,
+    "title": "Apporter ton repas au lieu d’acheter dehors",
+    "category": "Budget"
+  },
+  {
+    "id": 395,
+    "title": "Calculer ce que tu dépenses en snacks",
+    "category": "Budget"
+  },
+  {
+    "id": 396,
+    "title": "Créer une cagnotte pour un projet",
+    "category": "Budget"
+  },
+  {
+    "id": 397,
+    "title": "Apprendre un mot de finance",
+    "category": "Budget"
+  },
+  {
+    "id": 398,
+    "title": "Regarder une vidéo sur l’investissement",
+    "category": "Budget"
+  },
+  {
+    "id": 399,
+    "title": "Faire la liste de tes dettes",
+    "category": "Budget"
+  },
+  {
+    "id": 400,
+    "title": "Garder les tickets importants",
+    "category": "Budget"
+  },
+  {
+    "id": 401,
+    "title": "Vérifier tes comptes",
+    "category": "Budget"
+  },
+  {
+    "id": 402,
+    "title": "Mettre la monnaie dans une boîte",
+    "category": "Budget"
+  },
+  {
+    "id": 403,
+    "title": "Négocier un prix poliment",
+    "category": "Budget"
+  },
+  {
+    "id": 404,
+    "title": "Éviter une dépense inutile aujourd’hui",
+    "category": "Budget"
+  },
+  {
+    "id": 405,
+    "title": "Écrire ton prochain gros achat",
+    "category": "Budget"
+  },
+  {
+    "id": 406,
+    "title": "Utiliser un code de réduction",
+    "category": "Budget"
+  },
+  {
+    "id": 407,
+    "title": "Trier tes cartes bancaires",
+    "category": "Budget"
+  },
+  {
+    "id": 408,
+    "title": "Prévoir le budget de la semaine",
+    "category": "Budget"
+  },
+  {
+    "id": 409,
+    "title": "Faire un petit don à quelqu’un",
+    "category": "Budget"
+  },
+  {
+    "id": 410,
+    "title": "Planifier un objectif financier à 6 mois",
+    "category": "Budget"
+  },
+  {
+    "id": 411,
+    "title": "Faire un câlin à un proche",
+    "category": "Solidarité"
+  },
+  {
+    "id": 412,
+    "title": "Aider quelqu’un à porter quelque chose",
+    "category": "Solidarité"
+  },
+  {
+    "id": 413,
+    "title": "Laisser sa place à une personne âgée",
+    "category": "Solidarité"
+  },
+  {
+    "id": 414,
+    "title": "Préparer le thé pour la famille",
+    "category": "Solidarité"
+  },
+  {
+    "id": 415,
+    "title": "Dire « je t’aime » à un proche",
+    "category": "Solidarité"
+  },
+  {
+    "id": 416,
+    "title": "Passer du temps avec tes parents",
+    "category": "Solidarité"
+  },
+  {
+    "id": 417,
+    "title": "Jouer avec un enfant 10 minutes",
+    "category": "Solidarité"
+  },
+  {
+    "id": 418,
+    "title": "Cuisiner pour quelqu’un",
+    "category": "Solidarité"
+  },
+  {
+    "id": 419,
+    "title": "Écrire un mot gentil sur un papier",
+    "category": "Solidarité"
+  },
+  {
+    "id": 420,
+    "title": "Donner des vêtements à quelqu’un dans le besoin",
+    "category": "Solidarité"
+  },
+  {
+    "id": 421,
+    "title": "Donner à manger à un chat ou à un oiseau",
+    "category": "Solidarité"
+  },
+  {
+    "id": 422,
+    "title": "Ramasser un déchet dans la rue",
+    "category": "Solidarité"
+  },
+  {
+    "id": 423,
+    "title": "Laisser un pourboire généreux",
+    "category": "Solidarité"
+  },
+  {
+    "id": 424,
+    "title": "Dire « s’il te plaît » et « merci » toute la journée",
+    "category": "Solidarité"
+  },
+  {
+    "id": 425,
+    "title": "Aider un frère ou une sœur avec ses devoirs",
+    "category": "Solidarité"
+  },
+  {
+    "id": 426,
+    "title": "Rendre visite à un proche",
+    "category": "Solidarité"
+  },
+  {
+    "id": 427,
+    "title": "Rendre visite à un voisin âgé",
+    "category": "Solidarité"
+  },
+  {
+    "id": 428,
+    "title": "T’excuser auprès de quelqu’un",
+    "category": "Solidarité"
+  },
+  {
+    "id": 429,
+    "title": "Féliciter un enfant",
+    "category": "Solidarité"
+  },
+  {
+    "id": 430,
+    "title": "Raconter une histoire à un enfant",
+    "category": "Solidarité"
+  },
+  {
+    "id": 431,
+    "title": "Appeler tes grands-parents",
+    "category": "Solidarité"
+  },
+  {
+    "id": 432,
+    "title": "Organiser un repas en famille",
+    "category": "Solidarité"
+  },
+  {
+    "id": 433,
+    "title": "Regarder un film en famille",
+    "category": "Solidarité"
+  },
+  {
+    "id": 434,
+    "title": "Faire une promenade avec un proche",
+    "category": "Solidarité"
+  },
+  {
+    "id": 435,
+    "title": "Sourire à un inconnu",
+    "category": "Solidarité"
+  },
+  {
+    "id": 436,
+    "title": "Tenir la porte à quelqu’un",
+    "category": "Solidarité"
+  },
+  {
+    "id": 437,
+    "title": "Dire quelque chose de positif à chaque personne",
+    "category": "Solidarité"
+  },
+  {
+    "id": 438,
+    "title": "Écouter les soucis d’un ami",
+    "category": "Solidarité"
+  },
+  {
+    "id": 439,
+    "title": "Remercier ta mère ou ton père",
+    "category": "Solidarité"
+  },
+  {
+    "id": 440,
+    "title": "Offrir un cadeau fait main",
+    "category": "Solidarité"
+  },
+  {
+    "id": 441,
+    "title": "Participer à une action bénévole",
+    "category": "Solidarité"
+  },
+  {
+    "id": 442,
+    "title": "Donner du sang (si possible)",
+    "category": "Solidarité"
+  },
+  {
+    "id": 443,
+    "title": "Aider à débarrasser la table",
+    "category": "Solidarité"
+  },
+  {
+    "id": 444,
+    "title": "Aider à faire les courses",
+    "category": "Solidarité"
+  },
+  {
+    "id": 445,
+    "title": "Prendre une photo de famille",
+    "category": "Solidarité"
+  },
+  {
+    "id": 446,
+    "title": "Dire du bien d’une personne absente",
+    "category": "Solidarité"
+  },
+  {
+    "id": 447,
+    "title": "Ne pas te plaindre de la journée",
+    "category": "Solidarité"
+  },
+  {
+    "id": 448,
+    "title": "Pardonner une petite erreur",
+    "category": "Solidarité"
+  },
+  {
+    "id": 449,
+    "title": "Laisser quelqu’un passer devant toi",
+    "category": "Solidarité"
+  },
+  {
+    "id": 450,
+    "title": "Écrire à quelqu’un qui compte pour toi",
+    "category": "Solidarité"
+  },
+  {
+    "id": 451,
+    "title": "Apprendre 5 mots d’anglais",
+    "category": "Langues"
+  },
+  {
+    "id": 452,
+    "title": "Regarder une vidéo en anglais avec sous-titres",
+    "category": "Langues"
+  },
+  {
+    "id": 453,
+    "title": "Écouter une chanson en anglais et la comprendre",
+    "category": "Langues"
+  },
+  {
+    "id": 454,
+    "title": "Écrire 3 phrases en anglais",
+    "category": "Langues"
+  },
+  {
+    "id": 455,
+    "title": "Parler en anglais tout seul 2 minutes",
+    "category": "Langues"
+  },
+  {
+    "id": 456,
+    "title": "Apprendre une phrase en espagnol",
+    "category": "Langues"
+  },
+  {
+    "id": 457,
+    "title": "Apprendre « bonjour » dans une nouvelle langue",
+    "category": "Langues"
+  },
+  {
+    "id": 458,
+    "title": "Faire 1 leçon sur une application de langue",
+    "category": "Langues"
+  },
+  {
+    "id": 459,
+    "title": "Lire un texte en français à voix haute",
+    "category": "Langues"
+  },
+  {
+    "id": 460,
+    "title": "Écrire 5 phrases en français",
+    "category": "Langues"
+  },
+  {
+    "id": 461,
+    "title": "Apprendre un verbe conjugué",
+    "category": "Langues"
+  },
+  {
+    "id": 462,
+    "title": "Apprendre 3 expressions courantes",
+    "category": "Langues"
+  },
+  {
+    "id": 463,
+    "title": "Écouter un podcast en langue étrangère",
+    "category": "Langues"
+  },
+  {
+    "id": 464,
+    "title": "Traduire une phrase",
+    "category": "Langues"
+  },
+  {
+    "id": 465,
+    "title": "Écrire un mot en arabe classique",
+    "category": "Langues"
+  },
+  {
+    "id": 466,
+    "title": "Apprendre une phrase en amazigh",
+    "category": "Langues"
+  },
+  {
+    "id": 467,
+    "title": "Réviser le vocabulaire d’hier",
+    "category": "Langues"
+  },
+  {
+    "id": 468,
+    "title": "Regarder un dessin animé en anglais",
+    "category": "Langues"
+  },
+  {
+    "id": 469,
+    "title": "Lire les paroles d’une chanson en français",
+    "category": "Langues"
+  },
+  {
+    "id": 470,
+    "title": "Corriger une faute d’orthographe fréquente",
+    "category": "Langues"
+  },
+  {
+    "id": 471,
+    "title": "Écrire ton nom dans une autre écriture",
+    "category": "Langues"
+  },
+  {
+    "id": 472,
+    "title": "Apprendre l’alphabet d’une nouvelle langue",
+    "category": "Langues"
+  },
+  {
+    "id": 473,
+    "title": "Apprendre les chiffres en anglais",
+    "category": "Langues"
+  },
+  {
+    "id": 474,
+    "title": "Apprendre les jours de la semaine dans une langue",
+    "category": "Langues"
+  },
+  {
+    "id": 475,
+    "title": "Faire une dictée de 5 lignes",
+    "category": "Langues"
+  },
+  {
+    "id": 476,
+    "title": "Lire un menu dans une autre langue",
+    "category": "Langues"
+  },
+  {
+    "id": 477,
+    "title": "Enregistrer ta voix en lisant un texte",
+    "category": "Langues"
+  },
+  {
+    "id": 478,
+    "title": "Apprendre 5 mots utiles pour voyager",
+    "category": "Langues"
+  },
+  {
+    "id": 479,
+    "title": "Écrire un message à un ami en anglais",
+    "category": "Langues"
+  },
+  {
+    "id": 480,
+    "title": "Pratiquer la prononciation 5 minutes",
+    "category": "Langues"
+  },
+  {
+    "id": 481,
+    "title": "Te couper les ongles",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 482,
+    "title": "Te coiffer soigneusement",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 483,
+    "title": "Mettre de la crème hydratante",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 484,
+    "title": "Te laver le visage matin et soir",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 485,
+    "title": "Choisir une tenue propre",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 486,
+    "title": "Te parfumer",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 487,
+    "title": "Nettoyer tes lunettes",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 488,
+    "title": "Te raser ou tailler ta barbe",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 489,
+    "title": "Faire un masque pour le visage",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 490,
+    "title": "Prendre une longue douche chaude",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 491,
+    "title": "Hydrater tes lèvres",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 492,
+    "title": "Nettoyer ton peigne ou ta brosse",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 493,
+    "title": "Nettoyer tes chaussures",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 494,
+    "title": "Te dire quelque chose de positif devant le miroir",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 495,
+    "title": "Prendre une photo de toi aujourd’hui",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 496,
+    "title": "Prendre soin de tes mains",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 497,
+    "title": "Faire un bain de pieds",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 498,
+    "title": "Essayer une nouvelle coiffure",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 499,
+    "title": "Planifier tes soins de la semaine",
+    "category": "Prendre soin de soi"
+  },
+  {
+    "id": 500,
+    "title": "Te féliciter pour ce que tu as accompli aujourd’hui",
+    "category": "Prendre soin de soi"
+  }
+]

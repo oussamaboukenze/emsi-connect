@@ -1,0 +1,245 @@
+[
+  {
+    "id": "1",
+    "category": "Administratif",
+    "title": "Consulter le planning détaillé des contrôles",
+    "detail": "Le planning détaillé sera affiché le Lundi 16/11/2026",
+    "due": "2026-11-16",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "2",
+    "category": "Contrôle (23→28/11)",
+    "title": "Communication Professionnelle 5",
+    "detail": "Présentation Orale – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "3",
+    "category": "Contrôle (23→28/11)",
+    "title": "Business English",
+    "detail": "Présentation Orale – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "4",
+    "category": "Contrôle (23→28/11)",
+    "title": "Compétences Employabilité",
+    "detail": "Ateliers – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "5",
+    "category": "Contrôle (23→28/11)",
+    "title": "Data Mining",
+    "detail": "Contrôle écrit – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "6",
+    "category": "Contrôle (23→28/11)",
+    "title": "Deep Learning",
+    "detail": "Contrôle écrit – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "7",
+    "category": "Contrôle (23→28/11)",
+    "title": "Frameworks JEE et Architecture Micro-service",
+    "detail": "Projet (étape 1) – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "8",
+    "category": "Contrôle (23→28/11)",
+    "title": "Développement Multi-platforme : Flutter",
+    "detail": "Projet (étape 1) – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "9",
+    "category": "Contrôle (23→28/11)",
+    "title": "DevOps",
+    "detail": "Contrôle écrit – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "10",
+    "category": "Contrôle (23→28/11)",
+    "title": "ERP",
+    "detail": "Contrôle écrit – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "11",
+    "category": "Contrôle (23→28/11)",
+    "title": "Gouvernance des Systèmes d'Information",
+    "detail": "Contrôle écrit – semaine du 23 au 28/11/2026 (jour exact : voir planning du 16/11)",
+    "due": "2026-11-28",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "12",
+    "category": "Projet – étape 2",
+    "title": "Frameworks JEE et Architecture Micro-service",
+    "detail": "2ème étape d'évaluation du projet : dernière semaine de cours du semestre (date à confirmer)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "13",
+    "category": "Projet – étape 2",
+    "title": "Développement Multi-platforme : Flutter",
+    "detail": "2ème étape d'évaluation du projet : dernière semaine de cours du semestre (date à confirmer)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "14",
+    "category": "Examen final",
+    "title": "Communication Professionnelle 5",
+    "detail": "Examen écrit – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "15",
+    "category": "Examen final",
+    "title": "Business English",
+    "detail": "Examen écrit – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "16",
+    "category": "Examen final",
+    "title": "Compétences Employabilité",
+    "detail": "Présentation Orale – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "17",
+    "category": "Examen final",
+    "title": "Data Mining",
+    "detail": "Projet – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "18",
+    "category": "Examen final",
+    "title": "Deep Learning",
+    "detail": "Projet – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "19",
+    "category": "Examen final",
+    "title": "Frameworks JEE et Architecture Micro-service",
+    "detail": "Examen écrit – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "20",
+    "category": "Examen final",
+    "title": "Développement Multi-platforme : Flutter",
+    "detail": "Examen écrit – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "21",
+    "category": "Examen final",
+    "title": "DevOps",
+    "detail": "Projet – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "22",
+    "category": "Examen final",
+    "title": "ERP",
+    "detail": "Examen écrit – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "23",
+    "category": "Examen final",
+    "title": "Gouvernance des Systèmes d'Information",
+    "detail": "Examen écrit – date à définir (pas encore annoncée)",
+    "due": null,
+    "status": 0,
+    "priority": 1
+  },
+  {
+    "id": "24",
+    "category": "Certification CrossKnowledge",
+    "title": "CrossKnowledge – Module 1/3",
+    "detail": "À suivre ET valider avant le 15/12/2026. Après : risque de perdre l'accès à la plateforme.",
+    "due": "2026-12-15",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "25",
+    "category": "Certification CrossKnowledge",
+    "title": "CrossKnowledge – Module 2/3",
+    "detail": "À suivre ET valider avant le 15/12/2026. Après : risque de perdre l'accès à la plateforme.",
+    "due": "2026-12-15",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "26",
+    "category": "Certification CrossKnowledge",
+    "title": "CrossKnowledge – Module 3/3",
+    "detail": "À suivre ET valider avant le 15/12/2026. Après : risque de perdre l'accès à la plateforme.",
+    "due": "2026-12-15",
+    "status": 0,
+    "priority": 0
+  },
+  {
+    "id": "27",
+    "category": "Certification Oracle",
+    "title": "Valider la certification Oracle",
+    "detail": "Date limite 30/12/2026. Problème de compte/authentification : écrire à Mme Abir Jade (a.jade@emsi.ma)",
+    "due": "2026-12-30",
+    "status": 0,
+    "priority": 0
+  }
+]

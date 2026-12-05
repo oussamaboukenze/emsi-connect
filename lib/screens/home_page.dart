@@ -1,10 +1,41 @@
 import 'package:flutter/material.dart';
+import 'package:emsi_connect/screens/courses_page.dart';
+import 'package:emsi_connect/screens/profile_page.dart';
+import 'package:emsi_connect/screens/login_page.dart';
+import 'package:emsi_connect/screens/settings_page.dart';
+import 'package:emsi_connect/screens/about_page.dart';
+import 'package:emsi_connect/screens/multimedia_page.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
 
+  Widget rubrique(IconData icon, String title, {VoidCallback? onTap}) {
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(12),
+      child: Container(
+        padding: const EdgeInsets.all(12),
+        decoration: BoxDecoration(
+          color: Colors.blue.shade50,
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(color: Colors.blue),
+        ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(icon),
+            const SizedBox(height: 8),
+            Text(title, textAlign: TextAlign.center),
+          ],
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('EMSI Connect'),
@@ -18,7 +49,6 @@ class HomePage extends StatelessWidget {
               debugPrint('Notifications consultées');
             },
           ),
-
           IconButton(
             icon: const Icon(Icons.settings),
             onPressed: () {
@@ -27,10 +57,100 @@ class HomePage extends StatelessWidget {
           ),
         ],
       ),
-
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.all(16.0),
+      drawer: Drawer(
+        child: ListView(
+          padding: EdgeInsets.zero,
+          children: [
+            UserAccountsDrawerHeader(
+              decoration: BoxDecoration(color: colors.primary),
+              accountName: const Text('Étudiant EMSI'),
+              accountEmail: const Text('etudiant@emsi.ma'),
+              currentAccountPicture: CircleAvatar(
+                backgroundColor: colors.onPrimary,
+                child: Icon(Icons.person, color: colors.primary),
+              ),
+            ),
+            ListTile(
+              leading: const Icon(Icons.home_outlined),
+              title: const Text('Accueil'),
+              selected: true,
+              onTap: () => Navigator.pop(context),
+            ),
+            ListTile(
+              leading: const Icon(Icons.menu_book_outlined),
+              title: const Text('Mes cours'),
+              onTap: () {
+                Navigator.pop(context); // ferme le Drawer
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const CoursesPage()),
+                );
+              },
+            ),
+            ListTile(
+              leading: const Icon(Icons.person_outline),
+              title: const Text('Mon profil'),
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const ProfilePage()),
+                );
+              },
+            ),
+            ListTile(
+              leading: const Icon(Icons.perm_media),
+              title: const Text('Espace multimédia'),
+              onTap: () {
+                Navigator.pop(context); // Ferme le Drawer.
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => const MultimediaPage()),
+                );
+              },
+            ),
+            ListTile(
+              leading: const Icon(Icons.settings_outlined),
+              title: const Text('Paramètres'),
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const SettingsPage()),
+                );
+              },
+            ),
+            const Divider(),
+            ListTile(
+              leading: const Icon(Icons.info_outline),
+              title: const Text('À propos'),
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const AboutPage()),
+                );
+              },
+            ),
+            const Divider(),
+            ListTile(
+              leading: const Icon(Icons.logout),
+              title: const Text('Déconnexion'),
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.pushAndRemoveUntil(
+                  context,
+                  MaterialPageRoute(builder: (context) => const LoginPage()),
+                  (route) => false,
+                );
+              },
+            ),
+          ],
+        ),
+      ),
+      body: SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(16),
           child: Column(
             children: [
               Image.asset(
@@ -38,6 +158,7 @@ class HomePage extends StatelessWidget {
                 height: 160,
                 fit: BoxFit.cover,
               ),
+
               const SizedBox(height: 20),
 
               const Text(
@@ -62,121 +183,66 @@ class HomePage extends StatelessWidget {
                 textAlign: TextAlign.center,
               ),
 
-              //rubriques
               const SizedBox(height: 24),
 
-              Row(
-                children: [
-                  Expanded(
-                    child: Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: Colors.blue.shade50,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: Colors.blue),
-                      ),
-                      child: const Column(
-                        children: [Icon(Icons.menu_book), Text('Mes cours')],
-                      ),
-                    ),
-                  ),
+              // Grille adaptive des rubriques.
+              LayoutBuilder(
+                builder: (context, constraints) {
+                  final columns = constraints.maxWidth < 600 ? 2 : 3;
 
-                  const SizedBox(width: 12),
+                  return GridView.count(
+                    crossAxisCount: columns,
+                    crossAxisSpacing: 12,
+                    mainAxisSpacing: 12,
 
-                  Expanded(
-                    child: Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: Colors.blue.shade50,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: Colors.blue),
+                    // La page gère déjà le défilement.
+                    shrinkWrap: true,
+                    physics: const NeverScrollableScrollPhysics(),
+
+                    children: [
+                      rubrique(
+                        Icons.menu_book,
+                        'Mes cours',
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const CoursesPage(),
+                            ),
+                          );
+                        },
                       ),
-                      child: const Column(
-                        children: [
-                          Icon(Icons.calendar_month),
-                          Text('Planning'),
-                        ],
+                      rubrique(Icons.calendar_month, 'Planning'),
+                      rubrique(
+                        Icons.person,
+                        'Mon profil',
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const ProfilePage(),
+                            ),
+                          );
+                        },
                       ),
-                    ),
-                  ),
-                ],
+                      rubrique(Icons.task_alt, 'Mes tâches'),
+                      rubrique(
+                        Icons.person,
+                        'Mon profil',
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const ProfilePage(),
+                            ),
+                          );
+                        },
+                      ),
+                      rubrique(Icons.task_alt, 'Mes tâches'),
+                    ],
+                  );
+                },
               ),
-
-              const SizedBox(height: 12),
-
-              Row(
-                children: [
-                  Expanded(
-                    child: Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: Colors.blue.shade50,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: Colors.blue),
-                      ),
-                      child: const Column(
-                        children: [Icon(Icons.person), Text('Mon profil')],
-                      ),
-                    ),
-                  ),
-
-                  const SizedBox(width: 12),
-
-                  Expanded(
-                    child: Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: Colors.blue.shade50,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: Colors.blue),
-                      ),
-                      child: const Column(
-                        children: [Icon(Icons.task_alt), Text('Mes tâches')],
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-
-              const SizedBox(height: 24),
-
-              Row(
-                children: [
-                  Expanded(
-                    child: Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: Colors.blue.shade50,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: Colors.blue),
-                      ),
-                      child: const Column(
-                        children: [Icon(Icons.menu_book), Text('Mes cours')],
-                      ),
-                    ),
-                  ),
-
-                  const SizedBox(width: 12),
-
-                  Expanded(
-                    child: Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: Colors.blue.shade50,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: Colors.blue),
-                      ),
-                      child: const Column(
-                        children: [
-                          Icon(Icons.calendar_month),
-                          Text('Planning'),
-                        ],
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-
             ],
           ),
         ),

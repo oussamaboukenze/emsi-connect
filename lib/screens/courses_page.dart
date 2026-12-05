@@ -51,6 +51,13 @@ class CoursesPage extends StatelessWidget {
               },
             ),
           ), // Ferme Expanded
+          Padding(
+            padding: const EdgeInsets.all(12),
+            child: ElevatedButton(
+              onPressed: () => Navigator.pop(context),
+              child: const Text('Retour'),
+            ),
+          ),
         ], // Ferme children
       ), // Ferme Column
     );

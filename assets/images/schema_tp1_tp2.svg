@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1350" width="100%" height="100%" style="background:#0f172a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00796B"/>
+      <stop offset="100%" stop-color="#004D40"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Title Banner -->
+  <text x="550" y="55" text-anchor="middle" fill="#38bdf8" font-size="28" font-weight="900" letter-spacing="1.5">FLUTTER — CARTE VISUELLE MENTALE (TP1 &amp; TP2)</text>
+  <text x="550" y="85" text-anchor="middle" fill="#94a3b8" font-size="16">EMSI Connect • Pr. Aouraghe Ibtissame • Squelette et Hiérarchie des Widgets</text>
+
+  <!-- Outer Context: main() & runApp() -->
+  <rect x="40" y="115" width="1020" height="70" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="55" y="130" width="180" height="40" rx="8" fill="#38bdf8"/>
+  <text x="145" y="155" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="bold">1. main() + runApp()</text>
+  <text x="255" y="147" fill="#f1f5f9" font-size="14" font-weight="bold">« Le Démarreur » : Démarrage du moteur Flutter</text>
+  <text x="255" y="167" fill="#94a3b8" font-size="13">main() est le point d'entrée exécuté au lancement. runApp(const MyApp()) attache le widget racine à l'écran.</text>
+
+  <!-- MaterialApp Layer -->
+  <rect x="40" y="205" width="1020" height="1105" rx="18" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+  <rect x="55" y="220" width="170" height="35" rx="8" fill="#6366f1"/>
+  <text x="140" y="243" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">2. MaterialApp</text>
+  <text x="245" y="243" fill="#cbd5e1" font-size="14">« L'Enveloppe Globale » : Thème Material 3, titre système, gestion des polices et des routes.</text>
+
+  <!-- THE PHONE MOCKUP (Scaffold Visual) -->
+  <g transform="translate(80, 275)" filter="url(#shadow)">
+    <!-- Phone Body Outer -->
+    <rect x="0" y="0" width="460" height="980" rx="42" fill="#020617" stroke="#334155" stroke-width="6"/>
+    <!-- Phone Screen Inside -->
+    <rect x="15" y="15" width="430" height="950" rx="32" fill="url(#phoneGrad)"/>
+    
+    <!-- Camera Notch -->
+    <rect x="170" y="22" width="120" height="18" rx="9" fill="#020617"/>
+
+    <!-- ZONE 1: AppBar -->
+    <rect x="15" y="48" width="430" height="75" fill="url(#tealGrad)"/>
+    <text x="45" y="93" fill="#ffffff" font-size="20" font-weight="bold">EMSI Connect</text>
+    <!-- Notification Icon in AppBar -->
+    <circle cx="360" cy="87" r="18" fill="rgba(255,255,255,0.2)"/>
+    <text x="360" y="92" text-anchor="middle" fill="#ffffff" font-size="16">🔔</text>
+    <circle cx="405" cy="87" r="18" fill="rgba(255,255,255,0.2)"/>
+    <text x="405" y="92" text-anchor="middle" fill="#ffffff" font-size="16">⚙️</text>
+
+    <!-- ZONE 2: Body (SingleChildScrollView + Column) -->
+    <g transform="translate(30, 135)">
+      <!-- Campus / EMSI Logo -->
+      <rect x="0" y="5" width="400" height="100" rx="14" fill="#e2e8f0" stroke="#cbd5e1"/>
+      <text x="200" y="60" text-anchor="middle" fill="#475569" font-size="16" font-weight="bold">Image.asset('emsilogo.jpg')</text>
+
+      <!-- Welcome Title & Slogan -->
+      <text x="200" y="130" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="bold">Bienvenue sur EMSI Connect</text>
+      <text x="200" y="150" text-anchor="middle" fill="#16a34a" font-size="13" font-weight="600">Apprendre, progresser, réussir !</text>
+
+      <!-- TP2: STACK ZONE (Profil Mockup) -->
+      <g transform="translate(0, 175)" filter="url(#cardShadow)">
+        <rect x="0" y="0" width="400" height="150" rx="16" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+        <text x="15" y="24" fill="#15803d" font-size="12" font-weight="bold">TP2 : Stack (Bandeau + Photo superposée)</text>
+        
+        <!-- Background Banner -->
+        <rect x="15" y="32" width="370" height="70" rx="10" fill="url(#blueGrad)"/>
+        
+        <!-- Overlapping CircleAvatar via Align / Positioned -->
+        <circle cx="200" cy="102" r="38" fill="#ffffff" stroke="#0284c7" stroke-width="3"/>
+        <circle cx="200" cy="102" r="34" fill="#bae6fd"/>
+        <text x="200" y="109" text-anchor="middle" fill="#0369a1" font-size="24">👤</text>
+      </g>
+
+      <!-- Student Name and Program -->
+      <text x="200" y="355" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="bold">Sara El Amrani • S5</text>
+
+      <!-- TP1 / TP2: ROW + EXPANDED (Rubriques) -->
+      <g transform="translate(0, 380)">
+        <text x="5" y="-8" fill="#64748b" font-size="12" font-weight="bold">TP1 / TP2 : Rubriques (Row + Expanded + BoxDecoration)</text>
+        
+        <!-- Row 1 -->
+        <g>
+          <!-- Card 1 (Expanded) -->
+          <rect x="0" y="0" width="192" height="85" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+          <text x="96" y="38" text-anchor="middle" font-size="22">📖</text>
+          <text x="96" y="62" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="bold">Mes cours</text>
+
+          <!-- Card 2 (Expanded) -->
+          <rect x="208" y="0" width="192" height="85" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+          <text x="304" y="38" text-anchor="middle" font-size="22">📅</text>
+          <text x="304" y="62" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="bold">Planning</text>
+        </g>
+
+        <!-- Row 2 -->
+        <g transform="translate(0, 97)">
+          <!-- Card 3 (Expanded) -->
+          <rect x="0" y="0" width="192" height="85" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+          <text x="96" y="38" text-anchor="middle" font-size="22">👤</text>
+          <text x="96" y="62" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="bold">Mon profil</text>
+
+          <!-- Card 4 (Expanded) -->
+          <rect x="208" y="0" width="192" height="85" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+          <text x="304" y="38" text-anchor="middle" font-size="22">✅</text>
+          <text x="304" y="62" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="bold">Mes tâches</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- ZONE 3: FloatingActionButton -->
+    <circle cx="380" cy="890" r="30" fill="#00796B" filter="url(#cardShadow)"/>
+    <text x="380" y="898" text-anchor="middle" fill="#ffffff" font-size="28" font-weight="bold">+</text>
+  </g>
+
+  <!-- SIDE EXPLANATIONS (CALLOUT BLOCKS) -->
+  <g transform="translate(580, 275)">
+    <!-- 1. SCAFFOLD -->
+    <rect x="0" y="0" width="460" height="155" rx="14" fill="#1e293b" stroke="#00796B" stroke-width="2"/>
+    <rect x="15" y="15" width="130" height="30" rx="6" fill="#00796B"/>
+    <text x="80" y="35" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">SCAFFOLD</text>
+    <text x="160" y="35" fill="#5eead4" font-size="15" font-weight="bold">« Le Squelette de la Page »</text>
+    <text x="15" y="70" fill="#f8fafc" font-size="13" font-weight="600">• appBar : Barre du haut (titre, actions, icônes).</text>
+    <text x="15" y="95" fill="#f8fafc" font-size="13" font-weight="600">• body : Le contenu principal (reçoit 1 seul widget racine !).</text>
+    <text x="15" y="120" fill="#f8fafc" font-size="13" font-weight="600">• floatingActionButton : Bouton d'action flottant circulaire (+).</text>
+    <text x="15" y="142" fill="#94a3b8" font-size="12">💡 Scaffold donne le support blanc officiel de Material Design.</text>
+
+    <!-- 2. COLUMN vs ROW -->
+    <rect x="0" y="175" width="460" height="175" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+    <rect x="15" y="190" width="165" height="30" rx="6" fill="#3b82f6"/>
+    <text x="97" y="210" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">COLUMN &amp; ROW</text>
+    <text x="195" y="210" fill="#93c5fd" font-size="15" font-weight="bold">« Les Organisateurs »</text>
+    <text x="15" y="245" fill="#f8fafc" font-size="13">• <tspan fill="#38bdf8" font-weight="bold">Column</tspan> : Organise verticalement de haut en bas (axe Y).</text>
+    <text x="15" y="270" fill="#f8fafc" font-size="13">• <tspan fill="#38bdf8" font-weight="bold">Row</tspan> : Organise horizontalement côte à côte (axe X).</text>
+    <text x="15" y="295" fill="#f8fafc" font-size="13">• Elles prennent <tspan fill="#fbbf24" font-weight="bold">children: [&hellip;]</tspan> (une LISTE de widgets).</text>
+    <text x="15" y="325" fill="#fca5a5" font-size="12">⚠️ Attention : Column seule ne scrolle pas ! Si ça dépasse &rarr; crash.</text>
+    <text x="15" y="342" fill="#86efac" font-size="12">&rarr; Solution : entourer la Column de <tspan font-weight="bold">SingleChildScrollView</tspan>.</text>
+
+    <!-- 3. EXPANDED vs FLEXIBLE -->
+    <rect x="0" y="370" width="460" height="175" rx="14" fill="#1e293b" stroke="#8b5cf6" stroke-width="2"/>
+    <rect x="15" y="385" width="200" height="30" rx="6" fill="#8b5cf6"/>
+    <text x="115" y="405" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">EXPANDED &amp; FLEXIBLE</text>
+    <text x="230" y="405" fill="#c4b5fd" font-size="15" font-weight="bold">« Le Partage d'Espace »</text>
+    <text x="15" y="440" fill="#f8fafc" font-size="13">• <tspan fill="#a78bfa" font-weight="bold">Expanded</tspan> : Force l'élément à occuper TOUT l'espace dispo.</text>
+    <text x="15" y="465" fill="#f8fafc" font-size="13">  Ex: Deux Expanded dans une Row = 50% / 50% exactement !</text>
+    <text x="15" y="490" fill="#f8fafc" font-size="13">• <tspan fill="#a78bfa" font-weight="bold">Flexible</tspan> : Permet à l'élément de rétrécir si besoin sans forcer.</text>
+    <text x="15" y="525" fill="#fcd34d" font-size="12">💡 <tspan font-weight="bold">flex: 2</tspan> vs <tspan font-weight="bold">flex: 1</tspan> : Donne 2 parts au premier et 1 part au second.</text>
+
+    <!-- 4. STACK + POSITIONED / ALIGN -->
+    <rect x="0" y="565" width="460" height="155" rx="14" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
+    <rect x="15" y="580" width="165" height="30" rx="6" fill="#06b6d4"/>
+    <text x="97" y="600" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">STACK &amp; ALIGN</text>
+    <text x="195" y="600" fill="#67e8f9" font-size="15" font-weight="bold">« Le Sandwich / Calques »</text>
+    <text x="15" y="635" fill="#f8fafc" font-size="13">• Contrairement à Row/Column, <tspan fill="#22d3ee" font-weight="bold">Stack</tspan> superpose en profondeur (Z).</text>
+    <text x="15" y="660" fill="#f8fafc" font-size="13">• 1er enfant dans la liste = Fond (Bandeau bleu).</text>
+    <text x="15" y="685" fill="#f8fafc" font-size="13">• 2e enfant = Posé par dessus (Photo profil avec Align / Positioned).</text>
+    <text x="15" y="710" fill="#94a3b8" font-size="12">💡 Astuce : Mettre le Stack dans un SizedBox(height: 150).</text>
+
+    <!-- 5. CONTAINER, PADDING & SIZEDBOX -->
+    <rect x="0" y="740" width="460" height="235" rx="14" fill="#1e293b" stroke="#ec4899" stroke-width="2"/>
+    <rect x="15" y="755" width="220" height="30" rx="6" fill="#ec4899"/>
+    <text x="125" y="775" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">ESPACES &amp; DÉCORATION</text>
+    <text x="250" y="775" fill="#f472b6" font-size="15" font-weight="bold">« Les Finitions »</text>
+    <text x="15" y="810" fill="#f8fafc" font-size="13">• <tspan fill="#f472b6" font-weight="bold">Container</tspan> : La boîte tout-en-un (taille, couleur, bordure arrondie).</text>
+    <text x="15" y="835" fill="#f8fafc" font-size="13">• <tspan fill="#f472b6" font-weight="bold">BoxDecoration</tspan> : Décore le Container (borderRadius, border, color).</text>
+    <text x="15" y="865" fill="#f8fafc" font-size="13">• <tspan fill="#f472b6" font-weight="bold">Padding</tspan> : Espace <tspan font-style="italic">intérieur</tspan> (chambre &rarr; murs).</text>
+    <text x="15" y="890" fill="#f8fafc" font-size="13">• <tspan fill="#f472b6" font-weight="bold">SizedBox</tspan> : Crée un espace vide précis ou force une dimension.</text>
+    <text x="35" y="915" fill="#cbd5e1" font-size="12">&rarr; SizedBox(height: 12) entre 2 textes verticaux.</text>
+    <text x="35" y="935" fill="#cbd5e1" font-size="12">&rarr; SizedBox(width: 10) entre une icône et son libellé.</text>
+    <text x="15" y="962" fill="#94a3b8" font-size="12">💡 Règle d'or : Pour un simple espacement, préférez SizedBox à Container.</text>
+  </g>
+
+  <!-- Bottom Summary Formula -->
+  <g transform="translate(40, 1260)">
+    <rect x="0" y="0" width="1020" height="55" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+    <text x="510" y="34" text-anchor="middle" fill="#f8fafc" font-size="15">
+      <tspan fill="#38bdf8" font-weight="bold">main()</tspan> &rarr; <tspan fill="#818cf8" font-weight="bold">runApp()</tspan> &rarr; <tspan fill="#a78bfa" font-weight="bold">MaterialApp</tspan> &rarr; <tspan fill="#2dd4bf" font-weight="bold">Scaffold</tspan> &rarr; <tspan fill="#38bdf8" font-weight="bold">SingleChildScrollView</tspan> &rarr; <tspan fill="#60a5fa" font-weight="bold">Column</tspan> &rarr; [<tspan fill="#06b6d4">Stack</tspan>, <tspan fill="#c084fc">Row(Expanded)</tspan>]
+    </text>
+  </g>
+</svg>
